@@ -1,7 +1,7 @@
 ## Description
 > Pushes items from the open funnel part to the smaller pipe path
 
-> Spits out items that are not upgrade but placed in the upgrade slots
+> Spits out items that are not upgrades but placed in the upgrade slots
 
 ## States
 ![](http://i.imgur.com/y7ZumWo.png)
