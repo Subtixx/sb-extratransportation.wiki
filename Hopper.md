@@ -20,4 +20,5 @@
 `hopper`
 
 ## Changelog
-- Added in 
+- Added in [0aaec649e427f6ed7f4549fb323aa31bcb2a00fa](0aaec649e427f6ed7f4549fb323aa31bcb2a00fa)
+- Added upgrades in [8180980ba58047dc4d8779833a474c2c08954a09](8180980ba58047dc4d8779833a474c2c08954a09)
